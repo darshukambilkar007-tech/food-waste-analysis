@@ -1,0 +1,66 @@
+﻿Record_ID,Date,Area (Aurangabad),Source,Food_Type,Waste_Quantity_kg,Estimated_Edible_Percent,Main_Reason,Disposal_Method
+FW001,2026-11-01,Jalna Road,Grocery Store,Chapati,1.4,55,Plate leftovers,Animal Feed
+FW002,2026-11-02,Harsul,Grocery Store,Chapati,12.5,89,Over-preparation,Reused
+FW003,2026-11-03,Harsul,Household,Cooked Rice,2.6,49,Excess purchase,Composting
+FW004,2026-11-04,Jalna Road,Market,Fruit,13.2,89,Spoilage,Reused
+FW005,2026-11-05,Satara Parisar,Market,Bread,14.8,20,Plate leftovers,Reused
+FW006,2026-11-06,Garkheda,Hotel,Bread,3.6,63,Over-preparation,Reused
+FW007,2026-11-07,Satara Parisar,Household,Dal,15.4,53,Over-preparation,Reused
+FW008,2026-11-08,Naregaon,Market,Chapati,17.5,68,Over-preparation,Municipal Collection
+FW009,2026-11-09,Chikalthana,Grocery Store,Dal,10.8,28,Over-preparation,Animal Feed
+FW010,2026-11-10,Osmanpura,Hotel,Chapati,15.5,32,Spoilage,Reused
+FW011,2026-11-11,Chikalthana,Grocery Store,Dal,3.8,65,Plate leftovers,Municipal Collection
+FW012,2026-11-12,Satara Parisar,Grocery Store,Chapati,11.4,41,Excess purchase,Animal Feed
+FW013,2026-11-13,Chikalthana,Restaurant,Mixed Food,7.5,91,Plate leftovers,Municipal Collection
+FW014,2026-11-14,Osmanpura,Household,Fruit,15.0,60,Spoilage,Composting
+FW015,2026-11-15,Chikalthana,Restaurant,Dal,4.6,83,Spoilage,Reused
+FW016,2026-11-16,Osmanpura,Restaurant,Bread,3.4,91,Excess purchase,Reused
+FW017,2026-11-17,Shahgunj,Market,Snacks,7.2,37,Excess purchase,Composting
+FW018,2026-11-18,Aurangpura,Household,Chapati,3.6,40,Low customer demand,Composting
+FW019,2026-11-19,Osmanpura,College Canteen,Snacks,11.1,79,Excess purchase,Composting
+FW020,2026-11-20,Begumpura,Grocery Store,Chapati,12.6,88,Expired stock,Municipal Collection
+FW021,2026-11-21,Satara Parisar,Household,Bread,8.4,78,Over-preparation,Municipal Collection
+FW022,2026-11-22,Osmanpura,Market,Vegetables,9.6,33,Low customer demand,Animal Feed
+FW023,2026-11-23,CIDCO,Restaurant,Dal,14.0,89,Excess purchase,Municipal Collection
+FW024,2026-11-24,Jalna Road,College Canteen,Cooked Rice,2.9,66,Expired stock,Composting
+FW025,2026-11-25,Begumpura,Restaurant,Chapati,2.5,82,Over-preparation,Animal Feed
+FW026,2026-11-26,Naregaon,Restaurant,Mixed Food,17.1,41,Expired stock,Reused
+FW027,2026-11-27,Chikalthana,Restaurant,Fruit,13.1,71,Low customer demand,Municipal Collection
+FW028,2026-11-28,Seven Hills,College Canteen,Mixed Food,3.1,48,Over-preparation,Composting
+FW029,2026-11-29,Satara Parisar,Market,Fruit,11.0,20,Over-preparation,Composting
+FW030,2026-11-30,Naregaon,Restaurant,Chapati,16.4,62,Over-preparation,Animal Feed
+FW031,2026-11-01,Harsul,Hotel,Mixed Food,4.6,36,Low customer demand,Reused
+FW032,2026-11-02,Garkheda,Restaurant,Mixed Food,14.7,44,Over-preparation,Reused
+FW033,2026-11-03,Chikalthana,Hotel,Snacks,8.0,26,Low customer demand,Composting
+FW034,2026-11-04,Jalna Road,Household,Snacks,13.4,33,Plate leftovers,Animal Feed
+FW035,2026-11-05,Shahgunj,Market,Mixed Food,3.4,43,Expired stock,Animal Feed
+FW036,2026-11-06,CIDCO,Household,Mixed Food,14.7,90,Over-preparation,Composting
+FW037,2026-11-07,Jalna Road,Household,Fruit,3.8,82,Spoilage,Reused
+FW038,2026-11-08,Begumpura,Household,Vegetables,7.4,69,Expired stock,Reused
+FW039,2026-11-09,Satara Parisar,Hotel,Snacks,12.8,91,Low customer demand,Reused
+FW040,2026-11-10,Satara Parisar,Restaurant,Fruit,6.0,27,Excess purchase,Composting
+FW041,2026-11-11,Naregaon,Grocery Store,Dal,2.0,94,Spoilage,Animal Feed
+FW042,2026-11-12,Garkheda,Household,Chapati,15.5,28,Excess purchase,Animal Feed
+FW043,2026-11-13,Harsul,College Canteen,Chapati,17.0,92,Plate leftovers,Composting
+FW044,2026-11-14,Naregaon,Market,Chapati,8.1,94,Excess purchase,Municipal Collection
+FW045,2026-11-15,Osmanpura,Hotel,Fruit,12.4,60,Plate leftovers,Reused
+FW046,2026-11-16,Shahgunj,Restaurant,Bread,8.8,29,Over-preparation,Composting
+FW047,2026-11-17,Garkheda,Household,Fruit,9.6,36,Expired stock,Animal Feed
+FW048,2026-11-18,Osmanpura,Hotel,Bread,3.7,89,Low customer demand,Composting
+FW049,2026-11-19,Osmanpura,Grocery Store,Bread,16.8,33,Plate leftovers,Composting
+FW050,2026-11-20,Seven Hills,Household,Vegetables,5.6,46,Low customer demand,Animal Feed
+FW051,2026-11-21,Garkheda,Grocery Store,Bread,9.6,52,Over-preparation,Reused
+FW052,2026-11-22,Osmanpura,Hotel,Cooked Rice,1.1,36,Low customer demand,Animal Feed
+FW053,2026-11-23,CIDCO,Grocery Store,Mixed Food,10.4,74,Excess purchase,Composting
+FW054,2026-11-24,Naregaon,Household,Vegetables,10.3,67,Excess purchase,Animal Feed
+FW055,2026-11-25,Seven Hills,College Canteen,Vegetables,1.7,66,Over-preparation,Animal Feed
+FW056,2026-11-26,Aurangpura,Grocery Store,Fruit,12.3,65,Excess purchase,Animal Feed
+FW057,2026-11-27,CIDCO,Restaurant,Vegetables,17.6,42,Spoilage,Animal Feed
+FW058,2026-11-28,Satara Parisar,Grocery Store,Dal,14.3,72,Low customer demand,Animal Feed
+FW059,2026-11-29,CIDCO,Hotel,Vegetables,14.4,33,Spoilage,Reused
+FW060,2026-11-30,Osmanpura,Restaurant,Fruit,14.9,78,Expired stock,Animal Feed
+FW061,2026-11-01,Osmanpura,Restaurant,Cooked Rice,12.2,71,Expired stock,Composting
+FW062,2026-11-02,Naregaon,Hotel,Dal,11.9,71,Low customer demand,Municipal Collection
+FW063,2026-11-03,Harsul,Household,Chapati,15.9,53,Plate leftovers,Municipal Collection
+FW064,2026-11-04,Begumpura,Household,Chapati,11.1,64,Low customer demand,Municipal Collection
+FW065,2026-11-05,Osmanpura,College Canteen,Chapati,7.5,93,Plate leftovers,Composting
